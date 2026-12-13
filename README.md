@@ -17,7 +17,6 @@ of each as a convenience.
 * Exodus: https://github.com/gsjaardema/seacas/
 * Hypre: https://github.com/hypre-space/hypre/
 * Petaca: https://github.com/nncarlson/petaca/
-* YAJL: https://lloyd.github.io/yajl/
 * Metis: http://glaros.dtc.umn.edu/gkhome/metis/metis/download
 
 Truchas requires modified versions of the following libraries, which can
@@ -45,7 +44,7 @@ of compilers supported by Truchas.
 
 ### Quick Start Guide
 The packages that can be built are HDF5, NetCDF, Exodus, HYPRE, Petaca,
-YAJL, Chaco, Chaparral, Scorpio, METIS, and Portage. Compressed tar files
+Chaco, Chaparral, Scorpio, METIS, and Portage. Compressed tar files
 of their source distributions can be found in the `tarfiles` subdirectory.
 
 The basic procedure is simple (when it works). You create a build directory,
@@ -75,7 +74,7 @@ starting.
 By default cmake will configure the build of all packages. You can have cmake
 search for and use an existing installation of a package by setting
 `-D SEARCH_FOR_<pkg>=yes` on the cmake command line.  Here `<pkg>` can be
-`HDF5`, `NETCDF`, `EXODUS`, `HYPRE`, `YAJL`, `PETACA`, `METIS`, or `PORTAGE`.
+`HDF5`, `NETCDF`, `EXODUS`, `HYPRE`, `PETACA`, `METIS`, or `PORTAGE`.
 If it cannot find a suitable version it will go ahead and configure the
 build of the package. Note that that when searching, cmake always looks first
 in the installation directory.
